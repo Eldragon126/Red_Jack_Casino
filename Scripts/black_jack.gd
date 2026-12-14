@@ -332,8 +332,10 @@ func _unhandled_key_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_cancel") and not event.is_echo():
 		if SceneTransition.previous_scene != null:
 			SceneTransition.return_to_previous_scene()
+			Economy.blackjack_round = false
 		else:
 			SceneTransition.change_scene_short("res://Nodes/casino.tscn")
+			Economy.blackjack_round = false
 
 
 func _on_cheat_pressed() -> void:
