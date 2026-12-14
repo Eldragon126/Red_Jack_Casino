@@ -5,29 +5,37 @@
 [ext_resource type="FontFile" uid="uid://pxte84c2u6kk" path="res://Assets/Fonts/Alkhemikal.ttf" id="2_wtq5h"]
 
 [node name="Row" type="PanelContainer" unique_id=1356826547]
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 258.0
+offset_bottom = 70.0
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1070964976]
 layout_mode = 2
 
 [node name="NameLabel" type="Label" parent="HBoxContainer" unique_id=895859003]
-custom_minimum_size = Vector2(20, 0)
-custom_maximum_size = Vector2(64, -1)
+custom_minimum_size = Vector2(75, 0)
+custom_maximum_size = Vector2(75, -1)
 layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 1, 1)
 theme_override_fonts/font = ExtResource("1_bklpx")
-theme_override_font_sizes/font_size = 13
+theme_override_font_sizes/font_size = 12
+text = "MORE AND MORE AND MORE"
+autowrap_mode = 3
 
 [node name="InfoLabel" type="Label" parent="HBoxContainer" unique_id=1635843188]
-custom_minimum_size = Vector2(100, 64)
-custom_maximum_size = Vector2(160, 100)
+custom_minimum_size = Vector2(120, 70)
+custom_maximum_size = Vector2(130, 150)
 layout_mode = 2
+size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("2_wtq5h")
-theme_override_font_sizes/font_size = 12
+theme_override_font_sizes/font_size = 11
+text = "lots and lots and lots of words"
 autowrap_mode = 3
 
 [node name="BuyButton" type="Button" parent="HBoxContainer" unique_id=69326770]
-custom_minimum_size = Vector2(40, 0)
+custom_minimum_size = Vector2(45, 0)
 layout_mode = 2
+size_flags_horizontal = 8
 theme_override_fonts/font = ExtResource("2_5cnuy")
 theme_override_font_sizes/font_size = 10
+text = "BUTTTTONNN"
+autowrap_mode = 3
