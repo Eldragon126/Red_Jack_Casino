@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://1yaqijf4jqdx"]
+
+[ext_resource type="Script" uid="uid://hd2nrlxjymcv" path="res://Scripts/enter_21_game.gd" id="1_ql6ac"]
+[ext_resource type="FontFile" uid="uid://c2c23dhgpsans" path="res://Assets/Fonts/GrapeSoda.ttf" id="2_ov2cc"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yf5fn"]
+radius = 144.0
+height = 288.0
+
+[sub_resource type="Animation" id="Animation_ql6ac"]
+resource_name = "Button"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Button:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-60, -61), Vector2(-60, -51)]
+}
+
+[sub_resource type="Animation" id="Animation_ov2cc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Button:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-60, -61)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wlqhl"]
+_data = {
+&"Button": SubResource("Animation_ql6ac"),
+&"RESET": SubResource("Animation_ov2cc")
+}
+
+[node name="EnterGame" type="Area2D" unique_id=950481862]
+script = ExtResource("1_ql6ac")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1095037664]
+shape = SubResource("CapsuleShape2D_yf5fn")
+
+[node name="Button" type="Button" parent="." unique_id=1578101870]
+z_index = 20
+offset_left = -60.0
+offset_top = -61.0
+offset_right = 61.0
+offset_bottom = -29.0
+theme_override_fonts/font = ExtResource("2_ov2cc")
+theme_override_font_sizes/font_size = 24
+text = "Enter Game"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1122671170]
+libraries/ = SubResource("AnimationLibrary_wlqhl")
+autoplay = &"Button"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

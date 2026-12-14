@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://1cqf3h6ybx0u"]
+
+[ext_resource type="FontFile" uid="uid://d4hv6on533t8t" path="res://Assets/Fonts/KiwiSoda.ttf" id="1_2lycv"]
+[ext_resource type="Script" uid="uid://cdplke8yt145q" path="res://Scripts/chat_with_me.gd" id="1_ni8pj"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ii0yr"]
+radius = 117.03845
+
+[node name="ChatWithMe" type="Area2D" unique_id=126330065]
+script = ExtResource("1_ni8pj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1817656884]
+shape = SubResource("CircleShape2D_ii0yr")
+
+[node name="Chat" type="Button" parent="." unique_id=276932239]
+offset_left = -56.0
+offset_top = 34.0
+offset_right = 57.0
+offset_bottom = 65.0
+theme_override_fonts/font = ExtResource("1_2lycv")
+text = "Chat"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
+[connection signal="pressed" from="Chat" to="." method="_on_chat_pressed"]

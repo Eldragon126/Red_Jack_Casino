@@ -1,0 +1,28 @@
+[gd_resource type="ParticleProcessMaterial" format=3 uid="uid://dm6kunci4vlch"]
+
+[sub_resource type="Gradient" id="Gradient_afs8e"]
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_xxte5"]
+gradient = SubResource("Gradient_afs8e")
+
+[resource]
+particle_flag_disable_z = true
+angle_min = -295.6
+angle_max = -45.49999
+direction = Vector3(1, 1, 0)
+spread = 90.0
+initial_velocity_min = 94.74
+initial_velocity_max = 294.75
+gravity = Vector3(0, 100, 0)
+linear_accel_min = -34.74
+linear_accel_max = 37.899998
+radial_accel_min = -2.2351742e-06
+radial_accel_max = 64.21
+scale_max = 7.16
+color = Color(1, 0, 1, 1)
+color_ramp = SubResource("GradientTexture1D_xxte5")
+hue_variation_min = -1.0
+hue_variation_max = 0.99999994
+anim_speed_min = 0.08
+anim_speed_max = 0.84
+turbulence_enabled = true

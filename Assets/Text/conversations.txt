@@ -1,0 +1,196 @@
+Conversation 1
+"I jumped over a candle once."
+"Wouldn't recommend it"
+"It burned me so bad!"
+"To cope I just decided to gamble."
+
+Conversation 2
+"Why did the gambler bring a ladder to the casino?"
+"He heard the stakes were high"
+
+Conversation 3
+"They say one in every seven friends has a gambling addiction."
+"My money's on Dave."
+
+Conversation 4
+"My friend's poker game is getting out of hand."
+"Last night he bet his new-born son in a tense moment."
+"I thought to myself, “I’ve got aces; I might have to raise him."
+
+Conversation 5
+"What do you call a professional poker player who broke up with his girlfriend?"
+"Homeless."
+
+Conversation 6
+"I'm addicted to gambling."
+"I named my daughter Betty."
+"..."
+"Yeah."
+
+Conversation 7
+"What does a gambling addict call heaven?"
+"Par-a-dice."
+
+Conversation 8
+"Well, here I am!"
+"What are you're other two wishes?"
+
+Conversation 9
+"Are you the internet?"
+"Because I'm feeling a connection."
+
+Conversation 10
+"You're the milk carton to my oreo."
+
+Conversation 11
+"I'm not happy, Bob."
+"Not happy."
+
+Conversation 12
+"Are you a loan?"
+"Because you got my interest."
+
+Conversation 13
+"Want a raisin?"
+"No?"
+"How about a date?"
+
+Conversation 14
+"I love chatting with people!"
+
+Conversation 15
+"You want to hear a funny story?"
+"I thought you would."
+"Anyway, my friend Arthur went to a casino once."
+"He had a brand new strategy and was ready to win BIG!"
+"Arthur walked straight past the blackjack tables and even the roulette wheels."
+"He went to the slot machines, coming up to a shiny looking one."
+"Pulling out a twenty dollar bill, he pushed it into the slot."
+"Then, he pulled the lever."
+"Suddenly, a soda dropped into the tray at the bottom."
+"He said, \"Jackpot!\""
+"Then, I told him it was a vending machine."
+
+Conversation 15
+"I tried to make a fortune playing roulette but..."
+"...the whole plan just went around in circles."
+
+Conversation 16
+"I'd tell you a poker pun but..."
+"I just can't deal with the pressure."
+
+Conversation 17
+"I used to work at a card factory."
+"I lost my job because I couldn't shuffle my priorities."
+
+Conversation 18
+"I once knew a pirate."
+"He was a really good poker player.
+"Mostly because he knew how to handle a full deck."
+
+Conversation 19
+"I tried playing poker with some cows."
+"The steaks have never been higher."
+
+Conversation 20
+"Never let a dog play poker."
+"They always wag their tale when they get a good hand."
+
+Conversation 21
+"I bought a home slot machine to practice."
+"Now my living room is the only place where the house always wins."
+
+Conversation 22
+"My wallet goes on a strict diet every time I come here."
+
+Conversation 23
+"This is a magical place."
+"Time disappears almost as fast as my paycheck."
+
+Conversation 24
+"I entered into an origami tournament in Vegas."
+"Unfortunately, I folded right away."
+
+Conversation 25
+"Casinos never put clocks on the wall."
+"Nobody wants to watch their retirement fund tick away in real time."
+
+Conversation 26
+"Slot machines are great listeners."
+"They sit there and take everything you have."
+
+Conversation 27
+"Once I went to a casino for ghosts."
+"It was pretty boring."
+"They only played at the boo-lette table."
+
+Conversation 28
+"I told the cashier I wanted to cash out my dignity."
+"She said I was way below the table minimum."
+
+Conversation 29
+"Free drinks at the casino are actually the most expensive beverages you'll ever order."
+
+Conversation 30
+"I lost five hundred dollars here."
+"But guess what? I'm celebrating!"
+"I won ten dollars back!"
+
+Bathroom Joe
+1:
+"Hey there, pal!"
+"You wanna know something cool?"
+"This, here, is the black market run by your buddy, Bathroom Joe."
+"Buy as many cheats and disguises as you want."
+"..."
+"I have connections."
+2:
+"I got a tip for you, pal."
+"When you use the cheats, others might get suspicsious."
+"Make sure to wear the disguises too."
+3:
+"Cheating is always the way to go."
+"As long as you don't get caught."
+4:
+"My favorite disguise is the top hat."
+5:
+"My friend came in here once."
+"He thought he had a royal flush until he realized he was in the bathroom."
+6:
+"I've got a foolproof way to beat the house here."
+"Mostly because I'm hiding in the bathroom until this place closes."
+7:
+"This is the only room in the casino where you don't have to tip the dealer."
+8:
+"I think this buisness will go down the drain soon."
+
+Dealer
+1:
+"Welcome to blackjack!"
+"The only place where people pay me to hit them."
+2:
+"You want a tip for winning blackjack?"
+"Don't hit on a twenty."
+3:
+"I'm not saying I'm a magician but..."
+"I might make your chips disappear."
+4:
+"I worked at a calender factory before this."
+"I got fired for taking a couple days off."
+"Now I just deal with it."
+5:
+"I love my job."
+"Mostly because people pay me to ruin their evening."
+6:
+"Remember, basic strategy is just a fancy term."
+"It really means blaming the book when you lose."
+7:
+"I never get tired of shuffling."
+8:
+"I'm not saying these decks are heavy but, my wrists are getting a workout."
+9:
+"If you're looking for a good time, you're at the right table."
+"Just don't ask me for financial advice."
+10:
+"Don't worry if you lose a few hands."
+"Think of it as donating to the casino's air conditioning fund."

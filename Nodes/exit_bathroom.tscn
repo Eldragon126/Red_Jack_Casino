@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dpiwsdd1up3pk"]
+
+[ext_resource type="Script" uid="uid://ch027qni28fqy" path="res://Scripts/enter_bathroom.gd" id="1_rm1qp"]
+[ext_resource type="FontFile" uid="uid://c2c23dhgpsans" path="res://Assets/Fonts/GrapeSoda.ttf" id="2_ypagp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kkmu7"]
+size = Vector2(112, 107.5)
+
+[node name="Exit_bathroom" type="Area2D" unique_id=3087905]
+script = ExtResource("1_rm1qp")
+enter = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1470914568]
+shape = SubResource("RectangleShape2D_kkmu7")
+
+[node name="Button" type="Button" parent="." unique_id=775494629]
+process_mode = 3
+z_index = 4
+offset_left = -53.0
+offset_top = -12.0
+offset_right = 55.0
+offset_bottom = 12.000034
+mouse_behavior_recursive = 2
+theme_override_fonts/font = ExtResource("2_ypagp")
+text = "Exit Restroom"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
+[connection signal="focus_entered" from="Button" to="." method="_on_button_focus_entered"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

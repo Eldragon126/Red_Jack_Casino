@@ -1,0 +1,205 @@
+[gd_scene format=4 uid="uid://gmfigr48ow7v"]
+
+[ext_resource type="FontFile" uid="uid://c2c23dhgpsans" path="res://Assets/Fonts/GrapeSoda.ttf" id="1_0f6hb"]
+[ext_resource type="Texture2D" uid="uid://c6adc5x30sl13" path="res://Assets/SpriteSheets/REDJACKCASINO.png" id="1_12b7f"]
+[ext_resource type="Script" uid="uid://b4vx5vmfybnvm" path="res://Scripts/start_run.gd" id="1_vknhf"]
+[ext_resource type="Texture2D" uid="uid://bea34m6jd5wom" path="res://Assets/SpriteSheets/TINY.png" id="2_hf1jv"]
+[ext_resource type="PackedScene" uid="uid://bl2vfdtuxdov5" path="res://Nodes/casino_tiles.tscn" id="3_bkkyx"]
+[ext_resource type="Material" uid="uid://dm6kunci4vlch" path="res://Nodes/ConfettiMaterial.tres" id="3_xxte5"]
+[ext_resource type="Texture2D" uid="uid://bktrcwak1ac00" path="res://Assets/SpriteSheets/Pixel Art Card Deck/Hearts/Jack.png" id="5_5u0t1"]
+[ext_resource type="AudioStream" uid="uid://bi0q5sms3au2m" path="res://Assets/Music/Title Screen.mp3" id="8_2sg4r"]
+
+[sub_resource type="Animation" id="Animation_hf1jv"]
+resource_name = "Color Changing Background"
+length = 4.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/Background:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.97, 2.02, 2.96, 3.99),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0.1547299, 0.15959895, 1), Color(0.2238523, 8.295335e-05, 0.25657538, 1), Color(0.27377188, 0, 0.028094413, 1), Color(0.29174498, 0.00015358522, 0.3372055, 1), Color(0.14626083, 5.453214e-05, 0.5136419, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_bkkyx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer/Background:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0.1547299, 0.15959895, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xxte5"]
+_data = {
+&"Color Changing Background": SubResource("Animation_hf1jv"),
+&"RESET": SubResource("Animation_bkkyx")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hf1jv"]
+atlas = ExtResource("1_12b7f")
+region = Rect2(0, 0, 92, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bkkyx"]
+atlas = ExtResource("1_12b7f")
+region = Rect2(92, 0, 92, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xxte5"]
+atlas = ExtResource("1_12b7f")
+region = Rect2(0, 66, 92, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5u0t1"]
+atlas = ExtResource("1_12b7f")
+region = Rect2(92, 66, 92, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0f6hb"]
+atlas = ExtResource("1_12b7f")
+region = Rect2(0, 132, 92, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vknhf"]
+atlas = ExtResource("1_12b7f")
+region = Rect2(92, 132, 92, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2sg4r"]
+atlas = ExtResource("1_12b7f")
+region = Rect2(0, 198, 92, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tv26e"]
+atlas = ExtResource("1_12b7f")
+region = Rect2(92, 198, 92, 66)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hf1jv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bkkyx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xxte5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5u0t1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0f6hb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vknhf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2sg4r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tv26e")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="StartRun" type="Control" unique_id=1840916878]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vknhf")
+
+[node name="Start" type="Button" parent="." unique_id=2009040321]
+layout_mode = 0
+offset_left = 262.9668
+offset_top = 181.0
+offset_right = 357.9668
+offset_bottom = 215.0
+rotation = 0.116937056
+theme_override_fonts/font = ExtResource("1_0f6hb")
+text = "START RUN"
+
+[node name="Credits" type="Button" parent="." unique_id=1653286183]
+layout_mode = 0
+offset_left = 266.9668
+offset_top = 235.00002
+offset_right = 344.20883
+offset_bottom = 266.0
+rotation = -0.116937056
+theme_override_fonts/font = ExtResource("1_0f6hb")
+text = "CREDITS"
+
+[node name="Settings" type="Button" parent="." unique_id=686580428]
+visible = false
+layout_mode = 0
+offset_left = 264.96677
+offset_top = 273.0
+offset_right = 346.96677
+offset_bottom = 304.0
+rotation = 0.116937056
+theme_override_fonts/font = ExtResource("1_0f6hb")
+text = "OPTIONS"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=571076323]
+libraries/ = SubResource("AnimationLibrary_xxte5")
+autoplay = &"Color Changing Background"
+
+[node name="Background" type="Polygon2D" parent="AnimationPlayer" unique_id=1082359233]
+z_index = -5
+color = Color(0, 0.1547299, 0.15959895, 1)
+polygon = PackedVector2Array(0, 0, 640, 0, 640, 360, 0, 360)
+
+[node name="CASINOSIGN" type="AnimatedSprite2D" parent="." unique_id=314982190]
+position = Vector2(313, 90)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+autoplay = "default"
+
+[node name="TINY" type="Sprite2D" parent="." unique_id=1258546066]
+position = Vector2(372, 164)
+rotation = -0.23038344
+scale = Vector2(1.5000001, 1.5000001)
+texture = ExtResource("2_hf1jv")
+
+[node name="CoolEffects" type="GPUParticles2D" parent="." unique_id=376022944]
+position = Vector2(638, 2)
+rotation = 1.5707964
+amount = 50
+lifetime = 15.0
+randomness = 0.07
+process_material = ExtResource("3_xxte5")
+
+[node name="CoolEffects2" type="GPUParticles2D" parent="." unique_id=505874665]
+position = Vector2(4, 4)
+amount = 50
+lifetime = 15.0
+explosiveness = 0.05
+randomness = 0.07
+process_material = ExtResource("3_xxte5")
+
+[node name="CasinoTiles" parent="." unique_id=1293766391 instance=ExtResource("3_bkkyx")]
+tile_map_data = PackedByteArray("AAD//wcAAQADAAQAAAAAAAcAAQADAAQAAAABAAcAAQADAAQAAAACAAcAAQADAAQAAAADAAcAAQAEAAQAAAADAAgAAQAEAAUAAAADAAkAAQAOAAUAAAAEAAkAAQADAAQAAAAFAAkAAQAEAAQAAAAFAAoAAQAEAAUAAAAFAAsAAQAEAAUAAAAAAAgAAQADAAUAAAAAAAkAAQADAAUAAAAAAAoAAQADAAUAAAABAAoAAQADAAUAAAACAAoAAQADAAUAAAADAAoAAQADAAUAAAAEAAoAAQADAAUAAAACAAkAAQADAAUAAAACAAgAAQADAAUAAAABAAgAAQADAAUAAAABAAkAAQADAAUAAAD//wkAAQADAAUAAAD//wgAAQADAAUAAAD//woAAQADAAUAAAD//wsAAQADAAUAAAAAAAsAAQADAAUAAAABAAsAAQADAAUAAAACAAsAAQADAAUAAAADAAsAAQADAAUAAAAEAAsAAQADAAUAAAALAAkAAQACAAwAAAALAAoAAQACAA0AAAALAAsAAQACAA0AAAAMAAkAAQADAAwAAAAMAAoAAQADAA0AAAAMAAsAAQADAA0AAAANAAgAAQACAAwAAAANAAkAAQAPAA0AAAANAAoAAQADAA0AAAANAAsAAQADAA0AAAAOAAcAAQACAAwAAAAOAAgAAQAPAA0AAAAOAAkAAQADAA0AAAAOAAoAAQADAA0AAAAOAAsAAQADAA0AAAAPAAcAAQADAAwAAAAPAAgAAQADAA0AAAAPAAkAAQADAA0AAAAPAAoAAQADAA0AAAAPAAsAAQADAA0AAAAQAAcAAQADAAwAAAAQAAkAAQA5ABcAAAAQAAoAAQADAA0AAAAQAAsAAQADAA0AAAARAAcAAQADAAwAAAARAAoAAQADAA0AAAARAAsAAQADAA0AAAASAAcAAQADAAwAAAASAAgAAQADAA0AAAASAAkAAQADAA0AAAASAAoAAQADAA0AAAASAAsAAQADAA0AAAATAAcAAQADAAwAAAATAAgAAQADAA0AAAATAAkAAQADAA0AAAATAAoAAQADAA0AAAATAAsAAQADAA0AAAAUAAcAAQADAAwAAAAUAAgAAQADAA0AAAAUAAkAAQADAA0AAAAUAAoAAQADAA0AAAAUAAsAAQADAA0AAAA=")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1830033917]
+position = Vector2(546, 241)
+scale = Vector2(2, 2)
+texture = ExtResource("5_5u0t1")
+
+[node name="Song" type="AudioStreamPlayer" parent="." unique_id=656853346]
+stream = ExtResource("8_2sg4r")
+autoplay = true
+
+[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="Settings" to="." method="_on_settings_pressed"]

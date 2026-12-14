@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cd1o0dxu1yc31"]
+
+[ext_resource type="FontFile" uid="uid://d4hv6on533t8t" path="res://Assets/Fonts/KiwiSoda.ttf" id="1_bklpx"]
+[ext_resource type="FontFile" uid="uid://c2c23dhgpsans" path="res://Assets/Fonts/GrapeSoda.ttf" id="2_5cnuy"]
+[ext_resource type="FontFile" uid="uid://pxte84c2u6kk" path="res://Assets/Fonts/Alkhemikal.ttf" id="2_wtq5h"]
+
+[node name="Row" type="PanelContainer" unique_id=1356826547]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1070964976]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="HBoxContainer" unique_id=895859003]
+custom_minimum_size = Vector2(20, 0)
+custom_maximum_size = Vector2(64, -1)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_bklpx")
+theme_override_font_sizes/font_size = 13
+
+[node name="InfoLabel" type="Label" parent="HBoxContainer" unique_id=1635843188]
+custom_minimum_size = Vector2(100, 64)
+custom_maximum_size = Vector2(160, 100)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_wtq5h")
+theme_override_font_sizes/font_size = 12
+autowrap_mode = 3
+
+[node name="BuyButton" type="Button" parent="HBoxContainer" unique_id=69326770]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_5cnuy")
+theme_override_font_sizes/font_size = 10

@@ -1,0 +1,209 @@
+[gd_scene format=3 uid="uid://6eykd34enl08"]
+
+[ext_resource type="Script" uid="uid://cudl26udtr4jp" path="res://Scripts/black_jack.gd" id="1_pljco"]
+[ext_resource type="FontFile" uid="uid://c2c23dhgpsans" path="res://Assets/Fonts/GrapeSoda.ttf" id="2_ii0yr"]
+[ext_resource type="FontFile" uid="uid://pxte84c2u6kk" path="res://Assets/Fonts/Alkhemikal.ttf" id="3_3hgdh"]
+[ext_resource type="FontFile" uid="uid://d4hv6on533t8t" path="res://Assets/Fonts/KiwiSoda.ttf" id="4_duthh"]
+[ext_resource type="AudioStream" uid="uid://bhliahk1ijd15" path="res://Assets/Music/Red Jack.mp3" id="5_3hgdh"]
+
+[node name="BlackJack" type="Control" unique_id=682483791]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pljco")
+number_of_decks = 2
+
+[node name="DealerHandBox" type="HBoxContainer" parent="." unique_id=277287555]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.95
+anchor_top = 0.05
+anchor_right = 0.95
+anchor_bottom = 0.05
+offset_bottom = 0.0399971
+grow_horizontal = 0
+
+[node name="PlayerHandBox" type="HBoxContainer" parent="." unique_id=199830058]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_top = 0.95
+anchor_right = 0.05
+anchor_bottom = 0.95
+grow_vertical = 0
+
+[node name="ButtonContainer" type="VBoxContainer" parent="." unique_id=780981968]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -49.0
+offset_top = -50.5
+offset_right = 49.0
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HitButton" type="Button" parent="ButtonContainer" unique_id=1816382726]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ii0yr")
+text = "Hit"
+
+[node name="StandButton" type="Button" parent="ButtonContainer" unique_id=1294061520]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ii0yr")
+text = "Stand"
+
+[node name="NewRoundButton" type="Button" parent="ButtonContainer" unique_id=1957551393]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ii0yr")
+text = "New Round"
+
+[node name="Bet_Finished" type="Button" parent="ButtonContainer" unique_id=1954457692]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ii0yr")
+text = "Finish Bet"
+
+[node name="CHEAT" type="Button" parent="ButtonContainer" unique_id=1559310431]
+modulate = Color(0.98038036, 0.049013413, 1.92523e-07, 1)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_duthh")
+theme_override_font_sizes/font_size = 24
+text = "CHEAT"
+
+[node name="Button" type="Button" parent="ButtonContainer" unique_id=1151599322]
+modulate = Color(0.52156866, 1, 0.47843137, 1)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_3hgdh")
+text = "Disguise"
+
+[node name="Output" type="Label" parent="." unique_id=1814310072]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.045
+anchor_top = 0.012
+anchor_right = 0.276
+anchor_bottom = 0.657
+offset_right = 2.119995
+offset_bottom = 1.0
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_ii0yr")
+
+[node name="Background" type="Polygon2D" parent="." unique_id=1802175795]
+z_index = -10
+color = Color(1.8650665e-07, 0.161246, 0.086533986, 1)
+polygon = PackedVector2Array(0, 0, 640, 0, 640, 360, 0, 360)
+
+[node name="ChipSelection" type="HBoxContainer" parent="." unique_id=789705283]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -12.0
+offset_right = 12.0
+offset_bottom = 32.0
+grow_horizontal = 2
+
+[node name="TotalMoney" type="Label" parent="." unique_id=1321546190]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -11.5
+offset_bottom = 11.5
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_3hgdh")
+
+[node name="Bet" type="Label" parent="." unique_id=1010715541]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_duthh")
+
+[node name="Esc" type="Label" parent="." unique_id=2029858916]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("2_ii0yr")
+theme_override_font_sizes/font_size = 10
+text = "ESC"
+
+[node name="OwnedCheats" type="CanvasLayer" parent="." unique_id=1215814531]
+layer = 2
+
+[node name="GridContainer" type="GridContainer" parent="OwnedCheats" unique_id=1990654860]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Back" type="Button" parent="OwnedCheats/GridContainer" unique_id=573003501]
+layout_mode = 2
+text = "Back"
+
+[node name="Background" type="Polygon2D" parent="OwnedCheats" unique_id=482005600]
+z_index = -9
+color = Color(1.8650665e-07, 0.161246, 0.086533986, 1)
+polygon = PackedVector2Array(0, 0, 640, 0, 640, 360, 0, 360)
+
+[node name="Song" type="AudioStreamPlayer" parent="." unique_id=1976076541]
+stream = ExtResource("5_3hgdh")
+autoplay = true
+parameters/looping = true
+
+[node name="OwnedDisguises" type="CanvasLayer" parent="." unique_id=1164573044]
+layer = 3
+
+[node name="GridContainer" type="GridContainer" parent="OwnedDisguises" unique_id=965873137]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Back" type="Button" parent="OwnedDisguises/GridContainer" unique_id=887767752]
+layout_mode = 2
+text = "Back"
+
+[node name="Background" type="Polygon2D" parent="OwnedDisguises" unique_id=451377893]
+z_index = -10
+color = Color(1.8650665e-07, 0.161246, 0.086533986, 1)
+polygon = PackedVector2Array(0, 0, 640, 0, 640, 360, 0, 360)
+
+[connection signal="pressed" from="ButtonContainer/HitButton" to="." method="_on_hit_button_pressed"]
+[connection signal="pressed" from="ButtonContainer/StandButton" to="." method="_on_stand_button_pressed"]
+[connection signal="pressed" from="ButtonContainer/NewRoundButton" to="." method="_on_new_round_button_pressed"]
+[connection signal="pressed" from="ButtonContainer/Bet_Finished" to="." method="_on_bet_finished_pressed"]
+[connection signal="pressed" from="ButtonContainer/CHEAT" to="." method="_on_cheat_pressed"]
+[connection signal="pressed" from="ButtonContainer/Button" to="." method="_on_disguise_button_pressed"]
+[connection signal="pressed" from="OwnedCheats/GridContainer/Back" to="." method="_on_back_on_owned_cheats_pressed"]
+[connection signal="pressed" from="OwnedDisguises/GridContainer/Back" to="." method="_on_back_on_owned_disguise_pressed"]

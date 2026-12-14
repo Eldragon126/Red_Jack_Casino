@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://1btpbbvaricc"
+path="res://.godot/imported/SUNGLASSES (1).mp3-edf553fa04711a63059657d158091502.mp3str"
+
+[deps]
+
+source_file="res://Assets/Music/SUNGLASSES (1).mp3"
+dest_files=["res://.godot/imported/SUNGLASSES (1).mp3-edf553fa04711a63059657d158091502.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://cl2f22hvxmaed"]
+
+[ext_resource type="FontFile" uid="uid://pxte84c2u6kk" path="res://Assets/Fonts/Alkhemikal.ttf" id="1_s2iqi"]
+[ext_resource type="Script" uid="uid://4efq8fei66o1" path="res://Scripts/gameover.gd" id="1_syav8"]
+[ext_resource type="FontFile" uid="uid://c2c23dhgpsans" path="res://Assets/Fonts/GrapeSoda.ttf" id="3_q4a2s"]
+[ext_resource type="FontFile" uid="uid://d4hv6on533t8t" path="res://Assets/Fonts/KiwiSoda.ttf" id="3_r0pnv"]
+[ext_resource type="AudioStream" uid="uid://dx6njo8janf1g" path="res://Assets/Music/PingPong key of Ping.mp3" id="5_w0kwv"]
+
+[sub_resource type="Animation" id="Animation_q4a2s"]
+resource_name = "Color"
+length = 1.7666667
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CenterContainer/Label:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.53333336, 1, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [null, Color(1, 0, 1, 1), Color(0, 1, 1, 1), Color(1, 1, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_w0kwv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CenterContainer/Label:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [null]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0xx85"]
+_data = {
+&"Color": SubResource("Animation_q4a2s"),
+&"RESET": SubResource("Animation_w0kwv")
+}
+
+[node name="GAMEOVER" type="Control" unique_id=1073924908]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_syav8")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=895607541]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CenterContainer" unique_id=2058254918]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_s2iqi")
+theme_override_font_sizes/font_size = 65
+text = "busted!"
+
+[node name="Timer" type="Timer" parent="." unique_id=654330243]
+wait_time = 0.07
+autostart = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1310340487]
+libraries/ = SubResource("AnimationLibrary_0xx85")
+autoplay = &"Color"
+
+[node name="GameStats" type="Label" parent="." unique_id=1334316587]
+layout_mode = 0
+offset_right = 262.0
+offset_bottom = 70.0
+theme_override_fonts/font = ExtResource("3_q4a2s")
+text = "TEXT"
+
+[node name="ReasonForEnd" type="Label" parent="." unique_id=987986852]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 326.0
+offset_right = 261.0
+offset_bottom = 349.0
+theme_override_fonts/font = ExtResource("3_q4a2s")
+text = "TEXT"
+
+[node name="TryAgain" type="Label" parent="." unique_id=409835083]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -47.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_r0pnv")
+theme_override_font_sizes/font_size = 10
+text = "Try Again?    "
+
+[node name="Song" type="AudioStreamPlayer" parent="." unique_id=246551175]
+stream = ExtResource("5_w0kwv")
+autoplay = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

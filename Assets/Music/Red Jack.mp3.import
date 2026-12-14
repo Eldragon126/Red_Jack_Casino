@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bhliahk1ijd15"
+path="res://.godot/imported/Red Jack.mp3-6896d9877d75b693ce84aed5a870bee0.mp3str"
+
+[deps]
+
+source_file="res://Assets/Music/Red Jack.mp3"
+dest_files=["res://.godot/imported/Red Jack.mp3-6896d9877d75b693ce84aed5a870bee0.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

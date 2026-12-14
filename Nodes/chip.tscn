@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c50ukipq08x6e"]
+
+[ext_resource type="Script" uid="uid://dyeqj5qmvrwwp" path="res://Scripts/chip.gd" id="1_l3suj"]
+
+[node name="chip" type="TextureButton" unique_id=991446331]
+custom_minimum_size = Vector2(48, 48)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l3suj")

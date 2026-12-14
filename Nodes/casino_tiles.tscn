@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bl2vfdtuxdov5"]
+
+[ext_resource type="TileSet" uid="uid://csnhsiwthgudb" path="res://CasinoTiles.tres" id="1_fh1t3"]
+
+[node name="CasinoTiles" type="TileMapLayer" unique_id=1293766391]
+scale = Vector2(2, 2)
+tile_set = ExtResource("1_fh1t3")

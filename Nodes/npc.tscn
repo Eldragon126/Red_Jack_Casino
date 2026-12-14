@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://o0qb0yk84ohq"]
+
+[ext_resource type="Script" uid="uid://d0n6csm63p55k" path="res://Scripts/npc.gd" id="1_j8bt2"]
+[ext_resource type="PackedScene" uid="uid://1cqf3h6ybx0u" path="res://Nodes/chat_with_me.tscn" id="2_j8bt2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lgqmf"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pie2b"]
+radius = 20.0
+height = 44.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8bt2"]
+size = Vector2(325, 217)
+
+[node name="NPC" type="CharacterBody2D" unique_id=1856153468]
+z_index = 3
+motion_mode = 1
+script = ExtResource("1_j8bt2")
+
+[node name="sprite" type="AnimatedSprite2D" parent="." unique_id=977526203]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_lgqmf")
+
+[node name="Timer" type="Timer" parent="." unique_id=1418935966]
+wait_time = 0.005
+autostart = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=890165601]
+position = Vector2(0, 6)
+shape = SubResource("CapsuleShape2D_pie2b")
+
+[node name="ChatWithMe" parent="." unique_id=126330065 instance=ExtResource("2_j8bt2")]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1046555100]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=760725747]
+position = Vector2(1, 1)
+shape = SubResource("RectangleShape2D_j8bt2")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="someones_chatting" from="ChatWithMe" to="." method="_on_chat_with_me_someones_chatting"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

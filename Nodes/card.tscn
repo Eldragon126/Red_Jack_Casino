@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dnmfnkj724vbw"]
+
+[ext_resource type="Script" uid="uid://cox8wbblnpe5c" path="res://Scripts/card.gd" id="1_g1f2s"]
+
+[node name="Card" type="TextureRect" unique_id=756996604]
+custom_minimum_size = Vector2(59, 91)
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+script = ExtResource("1_g1f2s")

@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://rsr61m6piiuj"]
+
+[ext_resource type="Script" uid="uid://c6ya8jtpif7rx" path="res://Scripts/bathroom_joe.gd" id="1_6mkk4"]
+[ext_resource type="Texture2D" uid="uid://dch7j2agruuli" path="res://Assets/SpriteSheets/2D Top Down Pixel Art Characters/034.png" id="1_rcti1"]
+[ext_resource type="PackedScene" uid="uid://1cqf3h6ybx0u" path="res://Nodes/chat_with_me.tscn" id="3_rijal"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rijal"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(20, 0, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6mkk4"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(0, 0, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gwbi4"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(40, 0, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fi8lt"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(0, 32, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0uwgu"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(20, 32, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1gh5f"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(40, 32, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dy8na"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(0, 64, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l8dnm"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(20, 64, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v13th"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(40, 64, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_233xq"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(0, 96, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0lw6"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(20, 96, 20, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88cb3"]
+atlas = ExtResource("1_rcti1")
+region = Rect2(40, 96, 20, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i5elv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rijal")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6mkk4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rijal")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gwbi4")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fi8lt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0uwgu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1gh5f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0uwgu")
+}],
+"loop": 1,
+"name": &"left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dy8na")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l8dnm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v13th")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l8dnm")
+}],
+"loop": 1,
+"name": &"right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_233xq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0lw6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88cb3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0lw6")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rcti1"]
+size = Vector2(20, 43)
+
+[node name="BathroomJoe" type="CharacterBody2D" unique_id=1195260180]
+script = ExtResource("1_6mkk4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=945379436]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_i5elv")
+animation = &"down"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1619079572]
+position = Vector2(0, 11.5)
+shape = SubResource("RectangleShape2D_rcti1")
+
+[node name="ChatWithMe" parent="." unique_id=126330065 instance=ExtResource("3_rijal")]
+
+[connection signal="someones_chatting" from="ChatWithMe" to="." method="_on_chat_with_me_someones_chatting"]

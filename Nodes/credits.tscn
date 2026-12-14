@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://dr5xnvlb1gyu8"]
+
+[ext_resource type="FontFile" uid="uid://pxte84c2u6kk" path="res://Assets/Fonts/Alkhemikal.ttf" id="1_17tyq"]
+[ext_resource type="Script" uid="uid://ds8qgo1sbh6i2" path="res://Scripts/credits.gd" id="1_wsrse"]
+[ext_resource type="Material" uid="uid://dm6kunci4vlch" path="res://Nodes/ConfettiMaterial.tres" id="3_24efm"]
+[ext_resource type="FontFile" uid="uid://c2c23dhgpsans" path="res://Assets/Fonts/GrapeSoda.ttf" id="4_0gwk2"]
+[ext_resource type="AudioStream" uid="uid://v7w8c1qkonco" path="res://Assets/Music/Clarks Boss Fight.mp3" id="5_y0ksv"]
+
+[node name="Credits" type="Control" unique_id=1291330904]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wsrse")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1976516469]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Credits" type="Label" parent="CenterContainer" unique_id=1812415114]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_17tyq")
+theme_override_font_sizes/font_size = 24
+text = "Daisy Simmons: Costume Design
+The Twin Scarecrows (Brothers):
+Clark Simmons : Music Production
+Elden Simmons : Everything Else
+
+The Time Savers (Asset Pack References)
+RealRouge : Poker Chip Assets
+Vinchy007 : Card Assets
+IN BETWEEN THE LINES : Casino Assets
+IN BETWEEN THE LINES : Character Assets
+jeti : Pixel Fonts
+Thank you for playing!
+"
+
+[node name="CoolEffects" type="GPUParticles2D" parent="." unique_id=1908554090]
+position = Vector2(633, 7)
+rotation = 1.5707964
+amount = 50
+lifetime = 15.0
+randomness = 0.07
+process_material = ExtResource("3_24efm")
+
+[node name="Esc" type="Label" parent="." unique_id=348521593]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("4_0gwk2")
+theme_override_font_sizes/font_size = 10
+text = "ESC"
+
+[node name="CoolEffects2" type="GPUParticles2D" parent="." unique_id=712449957]
+position = Vector2(4, 4)
+amount = 50
+lifetime = 15.0
+explosiveness = 0.05
+randomness = 0.07
+process_material = ExtResource("3_24efm")
+
+[node name="Timer" type="Timer" parent="." unique_id=1555051357]
+wait_time = 0.07
+autostart = true
+
+[node name="Song" type="AudioStreamPlayer" parent="." unique_id=987841360]
+stream = ExtResource("5_y0ksv")
+autoplay = true
+parameters/looping = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

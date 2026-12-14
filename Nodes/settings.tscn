@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d28mt2j7msf1r"]
+
+[ext_resource type="Script" uid="uid://c1ju7do50lpul" path="res://Scripts/settings.gd" id="1_vi5ri"]
+[ext_resource type="FontFile" uid="uid://c2c23dhgpsans" path="res://Assets/Fonts/GrapeSoda.ttf" id="2_ybpf6"]
+
+[node name="Settings" type="Control" unique_id=108908364]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vi5ri")
+
+[node name="Esc" type="Label" parent="." unique_id=1321577224]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("2_ybpf6")
+theme_override_font_sizes/font_size = 10
+text = "ESC"

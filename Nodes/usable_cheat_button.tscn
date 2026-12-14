@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d1mt8gk6d5hgy"]
+
+[node name="UsableCheatButton" type="Button" unique_id=1184286367]
+offset_right = 110.0
+offset_bottom = 31.0
+text = "Usable Cheat"

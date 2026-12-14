@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c3syfct173ba7"]
+
+[ext_resource type="Script" uid="uid://c5w8lukmmtq6p" path="res://Scripts/roulette.gd" id="1_d3iu2"]
+[ext_resource type="FontFile" uid="uid://pxte84c2u6kk" path="res://Assets/Fonts/Alkhemikal.ttf" id="2_g0jxg"]
+[ext_resource type="FontFile" uid="uid://c2c23dhgpsans" path="res://Assets/Fonts/GrapeSoda.ttf" id="3_vpej1"]
+
+[node name="Roulette" type="Node2D" unique_id=332991545]
+script = ExtResource("1_d3iu2")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1027501600]
+custom_minimum_size = Vector2(640, 360)
+
+[node name="ComingSoon" type="Label" parent="CenterContainer" unique_id=566328378]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_g0jxg")
+theme_override_font_sizes/font_size = 60
+text = "COMING SOON"
+
+[node name="Esc" type="Label" parent="." unique_id=369984560]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("3_vpej1")
+theme_override_font_sizes/font_size = 10
+text = "ESC"
