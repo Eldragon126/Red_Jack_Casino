@@ -32,7 +32,7 @@ func build_cheat_list():
 		var cheat_data: Dictionary = CheatManager.blackjack_cheat_dictionary[cheat_name]
 		var row = cheat_row_scene_preload.instantiate()
 		row.get_node("HBoxContainer/NameLabel").text = cheat_name
-		row.get_node("HBoxContainer/InfoLabel").text = cheat_data["Info"]
+		row.get_node("HBoxContainer/InfoLabel").text = cheat_data["Info"] + "\nCooldown: " + str(cheat_data["Cooldown"]) + " (rounds)"+ "\nUses: " + str(cheat_data["Max Uses"]) + "\nSuspicion + " + str(cheat_data["Starting Sus"]) + "\nSus Addition Per Use: " + str(cheat_data["Sus Increase"])
 		row.get_node("HBoxContainer/BuyButton").text = "Buy $" + str(cheat_data["Cost"])
 		if CheatManager.owned_cheats.has(cheat_name):
 			row.get_node("HBoxContainer/BuyButton").text = "Upgrade $" + str(cheat_data["Cost"]) + "+ lvl * 100"
@@ -54,7 +54,7 @@ func build_disguise_list():
 		var row = cheat_row_scene_preload.instantiate()
 		
 		row.get_node("HBoxContainer/NameLabel").text = costume_name
-		row.get_node("HBoxContainer/InfoLabel").text = data["Description"]
+		row.get_node("HBoxContainer/InfoLabel").text = data["Description"] + "\nSuspicion Subtractor: " + str(data["Initial_Sus_Sub"]) + "(per use)" + "\nUses: " + str(data["Max Uses"])
 		
 		var buy_btn : Button = row.get_node("HBoxContainer/BuyButton")
 		if DisguiseManager.players_costume_collection.has(costume_name):

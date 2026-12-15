@@ -22,8 +22,8 @@ text = "MORE AND MORE AND MORE"
 autowrap_mode = 3
 
 [node name="InfoLabel" type="Label" parent="HBoxContainer" unique_id=1635843188]
-custom_minimum_size = Vector2(120, 70)
-custom_maximum_size = Vector2(130, 150)
+custom_minimum_size = Vector2(150, 70)
+custom_maximum_size = Vector2(150, 150)
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("2_wtq5h")

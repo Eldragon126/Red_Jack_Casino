@@ -376,7 +376,7 @@ func _on_cheat_button_pressed(cheat_button):
 			print("Applied cheat")
 			$Output.text += "\nSuspicion level: " + str(CheatManager.suspicion)
 			$Output.text += "\nCooldown Reset: " + str(CheatManager.blackjack_cheat_dictionary[cheat_button.text]["Cooldown"]) + " rounds"
-			$Output.text += "\nUses Left: " + str(CheatManager.owned_cheats[cheat_button.text])
+			$Output.text += "\nUses Left: " + str(CheatManager.owned_cheats[cheat_button.text]["Uses Left"])
 			
 		else:
 			print("Didn't apply cheat.")
@@ -524,7 +524,7 @@ func _on_costume_button_pressed(costume_button):
 			add_usable_costumes()
 			print("Applied Costume")
 			$Output.text += "\nApplied Costume for Current Round."
-			$Output.text += "\nUses Left: " + str(DisguiseManager.costume_selection[costume_button.text])
+			$Output.text += "\nUses Left: " + str(DisguiseManager.costume_selection[costume_button.text]["Uses Left"])
 		else:
 			print("Didn't apply cheat.")
 
